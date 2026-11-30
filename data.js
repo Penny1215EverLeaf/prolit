@@ -519,6 +519,14 @@ window.MEDIA = [
   "live": true
  },
  {
+  "type": "video",
+  "title": "世界尽头的邮箱",
+  "cat": "图片物料",
+  "cover": "assets/covers/v22.jpg",
+  "src": "assets/videos/%E5%9B%BE%E7%89%87%E7%89%A9%E6%96%99/wuliao_1128.mp4",
+  "live": true
+ },
+ {
   "type": "image",
   "title": "005wVXMDgy1igqygbrfp2j33uw2dox6z",
   "cat": "图片物料",
